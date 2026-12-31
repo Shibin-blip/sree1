@@ -1,16 +1,49 @@
+```html
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+
     <meta name="theme-color" content="#080914">
+
+    <meta name="mobile-web-app-capable" content="yes">
+
     <title>ASCII Eyes — Living Letter Background</title>
+
     <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <video id="source" class="video-source" src="background.mp4" muted loop playsinline preload="auto"></video>
-    <img id="rose-source" class="rose-source" src="rose.svg" alt="">
-    <canvas id="background" aria-hidden="true"></canvas>
+</head>
+
+<body>
+
+    <video
+        id="source"
+        class="video-source"
+        src="background.mp4"
+        muted
+        loop
+        playsinline
+        webkit-playsinline
+        preload="auto">
+    </video>
+
+    <img
+        id="rose-source"
+        class="rose-source"
+        src="rose.svg"
+        alt=""
+    >
+
+    <canvas
+        id="background"
+        aria-hidden="true">
+    </canvas>
+
     <script src="app.js"></script>
-  </body>
+
+</body>
 </html>
+```
